@@ -1,4 +1,5 @@
-# Jaye Johnson — Jr Developer & Research Professional
+
+# Jaye Johnson — Frontend Developer in Training & Research Professional
 
 Based in CA · [LinkedIn](https://www.linkedin.com/in/jayevajohnson) · [GitHub](https://github.com/JayeVAJohnson) · [Live Site](https://jayevajohnson.github.io/Portfolio)
 
@@ -87,4 +88,3 @@ UC Irvine / Pomona College — B.A. Track in Progress · Communication & Media S
 *All of this - all of us - a living document — always iterating.*
 
 🦄 Certifications in progress · [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayevajohnson)
-
