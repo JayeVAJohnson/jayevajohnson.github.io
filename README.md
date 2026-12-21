@@ -10,6 +10,16 @@ A second set of hands with a researcher's eye. I've spent 10+ years working acro
 > "I've come to realize I need to find more ways to better illustrate my self-taught technical knowledge more demonstrably — so here I am."
 
 ---
+<details>
+  <summary>GitHub Stats ⚡</summary>
+
+  <a href="#">![GitHub stats](https://github-readme-stats.vercel.app/api?username=jayevajohnson&theme=blueberry&count_private=true&hide_border=true&line_height=20)</a>
+  <a href="#">![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jayevajohnson&layout=compact&theme=blueberry&count_private=true&hide_border=true)</a>
+</details>
+
+<!-- Stats powered by github-readme-stats (github.com/anuraghazra/github-readme-stats) by Anurag Hazra -->
+<!-- Layout: @tandpfun -->
+
 
 ## Experience
 
